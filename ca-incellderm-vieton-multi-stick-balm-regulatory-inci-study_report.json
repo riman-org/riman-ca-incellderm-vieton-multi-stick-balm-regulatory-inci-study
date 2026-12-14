@@ -864,5 +864,9 @@
       ],
       "conclusion": "L'étude RIMAN RESEARCH confirme que, bien que le Vieton Multi Stick Balm d'INCELLDERM excelle dans l'adaptation sensorielle aux microclimats canadiens, il fait face à des obstacles substantiels en matière de confiance réglementaire et de recommandation. Le taux élevé Top-2-Box pour la texture (71,0 %) valide l'adéquation physique de la formulation, mais le NPS négatif (-23,5) signale une déconnexion entre la performance du produit et la confiance des consommateurs. Les priorités stratégiques doivent inclure la publication de données cliniques localisées pour contrer la préoccupation de 91,0 % concernant le manque de preuves locales et améliorer la transparence du site web pour satisfaire la préférence de 64,0 % pour la vérification directe par la marque. En renforçant la crédibilité de la technologie Acide Hyaluronique à 8 Couches et en fournissant une documentation INCI descendante claire, RIMAN peut transformer les utilisateurs passifs en promoteurs actifs, améliorant ainsi la pénétration du marché dans le paysage hautement réglementé du Canada."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
